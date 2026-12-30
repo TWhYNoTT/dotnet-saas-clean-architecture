@@ -1,0 +1,11 @@
+﻿services:
+  api:
+    build: .
+    restart: unless-stopped
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.saas-api.rule=Host(`api.example.com`)"
+      - "traefik.http.routers.saas-api.tls=true"
+      - "traefik.http.routers.saas-api.tls.certresolver=letsencrypt"
