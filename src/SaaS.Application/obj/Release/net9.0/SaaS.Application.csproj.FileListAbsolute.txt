@@ -1,0 +1,16 @@
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\bin\Release\net9.0\SaaS.Application.deps.json
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\bin\Release\net9.0\SaaS.Application.dll
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\bin\Release\net9.0\SaaS.Application.pdb
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\bin\Release\net9.0\SaaS.Domain.dll
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\bin\Release\net9.0\SaaS.Domain.pdb
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\obj\Release\net9.0\SaaS.Application.csproj.AssemblyReference.cache
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\obj\Release\net9.0\SaaS.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\obj\Release\net9.0\SaaS.Application.AssemblyInfoInputs.cache
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\obj\Release\net9.0\SaaS.Application.AssemblyInfo.cs
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\obj\Release\net9.0\SaaS.Application.csproj.CoreCompileInputs.cache
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\obj\Release\net9.0\SaaS.Application.sourcelink.json
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\obj\Release\net9.0\SaaS.App.D64653CB.Up2Date
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\obj\Release\net9.0\SaaS.Application.dll
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\obj\Release\net9.0\refint\SaaS.Application.dll
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\obj\Release\net9.0\SaaS.Application.pdb
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Application\obj\Release\net9.0\ref\SaaS.Application.dll

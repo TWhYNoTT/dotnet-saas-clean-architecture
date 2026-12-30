@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "SaaS.Api/1.0.0": {
+        "dependencies": {
+          "SaaS.Application": "1.0.0",
+          "SaaS.Domain": "1.0.0"
+        },
+        "runtime": {
+          "SaaS.Api.dll": {}
+        }
+      },
+      "SaaS.Application/1.0.0": {
+        "dependencies": {
+          "SaaS.Domain": "1.0.0"
+        },
+        "runtime": {
+          "SaaS.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SaaS.Domain/1.0.0": {
+        "runtime": {
+          "SaaS.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SaaS.Api/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SaaS.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SaaS.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

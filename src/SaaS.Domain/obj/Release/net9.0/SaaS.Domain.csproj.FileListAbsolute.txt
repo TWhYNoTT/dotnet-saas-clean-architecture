@@ -1,0 +1,12 @@
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Domain\bin\Release\net9.0\SaaS.Domain.deps.json
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Domain\bin\Release\net9.0\SaaS.Domain.dll
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Domain\bin\Release\net9.0\SaaS.Domain.pdb
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Domain\obj\Release\net9.0\SaaS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Domain\obj\Release\net9.0\SaaS.Domain.AssemblyInfoInputs.cache
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Domain\obj\Release\net9.0\SaaS.Domain.AssemblyInfo.cs
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Domain\obj\Release\net9.0\SaaS.Domain.csproj.CoreCompileInputs.cache
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Domain\obj\Release\net9.0\SaaS.Domain.sourcelink.json
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Domain\obj\Release\net9.0\SaaS.Domain.dll
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Domain\obj\Release\net9.0\refint\SaaS.Domain.dll
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Domain\obj\Release\net9.0\SaaS.Domain.pdb
+D:\MyCV\open-source\dotnet-saas-clean-architecture\src\SaaS.Domain\obj\Release\net9.0\ref\SaaS.Domain.dll

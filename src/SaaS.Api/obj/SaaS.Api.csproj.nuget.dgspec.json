@@ -1,0 +1,217 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Api\\SaaS.Api.csproj": {}
+  },
+  "projects": {
+    "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Api\\SaaS.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Api\\SaaS.Api.csproj",
+        "projectName": "SaaS.Api",
+        "projectPath": "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Api\\SaaS.Api.csproj",
+        "packagesPath": "C:\\Users\\Abdelrahman\\.nuget\\packages\\",
+        "outputPath": "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Api\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Abdelrahman\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Application\\SaaS.Application.csproj": {
+                "projectPath": "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Application\\SaaS.Application.csproj"
+              },
+              "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Domain\\SaaS.Domain.csproj": {
+                "projectPath": "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Domain\\SaaS.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.310/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Application\\SaaS.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Application\\SaaS.Application.csproj",
+        "projectName": "SaaS.Application",
+        "projectPath": "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Application\\SaaS.Application.csproj",
+        "packagesPath": "C:\\Users\\Abdelrahman\\.nuget\\packages\\",
+        "outputPath": "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Abdelrahman\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Domain\\SaaS.Domain.csproj": {
+                "projectPath": "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Domain\\SaaS.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.310/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Domain\\SaaS.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Domain\\SaaS.Domain.csproj",
+        "projectName": "SaaS.Domain",
+        "projectPath": "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Domain\\SaaS.Domain.csproj",
+        "packagesPath": "C:\\Users\\Abdelrahman\\.nuget\\packages\\",
+        "outputPath": "D:\\MyCV\\open-source\\dotnet-saas-clean-architecture\\src\\SaaS.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Abdelrahman\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.310/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
